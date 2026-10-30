@@ -1,0 +1,26 @@
+name: Actualizar lista Roku
+
+on:
+  push:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validar-y-publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+      - name: Validar streams HLS
+        run: python3 validador_roku.py
+      - name: Publicar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tv.m3u tv_completa.m3u
+          git diff --cached --quiet || git commit -m "Actualizar lista IPTV validada"
+          git push

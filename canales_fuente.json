@@ -1,0 +1,22 @@
+[
+  {"name": "Señal Colombia HD", "group": "Colombia Nacionales/Regionales", "url": "https://streaming.rtvc.gov.co/RTVC/colombia_main.m3u8"},
+  {"name": "Canal Institucional HD", "group": "Colombia Nacionales/Regionales", "url": "https://streaming.rtvc.gov.co/RTVC/institucional_main.m3u8"},
+  {"name": "RCN Más", "group": "Colombia Nacionales/Regionales", "url": "https://rcntv-rcnmas-1-us.roku.wurl.tv/playlist.m3u8"},
+  {"name": "RCN Xtra", "group": "Colombia Nacionales/Regionales", "url": "https://latv-rcn-xtra-1-mx.tcl.wurl.tv/playlist.m3u8"},
+  {"name": "CityTV Bogotá", "group": "Colombia Nacionales/Regionales", "url": "https://mdstrm.com/live-stream/5e4f85c3f9659f08d647f4f3.m3u8"},
+  {"name": "Telecaribe HD", "group": "Colombia Nacionales/Regionales", "url": "https://mediastream.telecaribe.co/live/TV/playlist.m3u8"},
+  {"name": "Teleantioquia HD", "group": "Colombia Nacionales/Regionales", "url": "https://streaming.teveo.com.co/live/TATV/index.m3u8"},
+  {"name": "Telecafé HD", "group": "Colombia Nacionales/Regionales", "url": "https://canaltelecafe-stream.com/app/live/index.m3u8"},
+  {"name": "Canal Capital HD", "group": "Colombia Nacionales/Regionales", "url": "https://live.canalcapital.gov.co/live-channel/stream_720p.m3u8"},
+  {"name": "Canal Congreso", "group": "Colombia Nacionales/Regionales", "url": "https://cdn.colombiawebs.com/congreso/live.m3u8"},
+  {"name": "Win Sports (FAST Oficial)", "group": "Deportes", "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=817"},
+  {"name": "Win Sports SD (Opción 1)", "group": "Deportes", "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8"},
+  {"name": "Win Sports HD (Opción 2)", "group": "Deportes", "url": "http://179.1.132.203:8000/play/a034/index.m3u8"},
+  {"name": "Win Sports+ HD (Opción 1)", "group": "Deportes", "url": "http://186.148.163.18:8000/play/a043/index.m3u8"},
+  {"name": "Win Sports+ HD (Opción 2)", "group": "Deportes", "url": "http://190.60.39.198:8000/play/a0b6/index.m3u8"},
+  {"name": "Win Sports+ HD (Opción 3)", "group": "Deportes", "url": "http://181.78.24.67:8010/play/a05w/index.m3u8"},
+  {"name": "ESPN (Opción 1)", "group": "Deportes", "url": "http://190.60.52.28:5001/play/a0d7/index.m3u8"},
+  {"name": "ESPN HD (Opción 2)", "group": "Deportes", "url": "http://190.60.52.28:5001/play/a0ar/index.m3u8"},
+  {"name": "ESPN 2", "group": "Deportes", "url": "http://190.60.52.28:5001/play/a0ak/index.m3u8"},
+  {"name": "ESPN Premium HD", "group": "Deportes", "url": "http://190.60.52.28:5001/play/a09d/index.m3u8"}
+]
