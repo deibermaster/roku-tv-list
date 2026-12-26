@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 group-title="Colombia Nacionales/Regionales",RCN Más
 https://rcntv-rcnmas-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="Deportes",Win Sports SD (Opción 1)
+http://138.121.15.230:9002/WIN-SPORT/index.m3u8
